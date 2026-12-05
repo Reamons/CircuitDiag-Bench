@@ -1,0 +1,157 @@
+{
+  "qwen2.5_0.5b_instruct": {
+    "display_name": "Qwen2.5-0.5B-Instruct",
+    "org": "Alibaba (Qwen2.5)",
+    "params": "0.5B",
+    "hf_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "total_items": 60,
+    "correct_count": 32,
+    "accuracy": 53.33,
+    "format_compliance": 100.0,
+    "avg_latency_s": 0.666,
+    "category_accuracy": {
+      "DC & Resistor Networks": 50.0,
+      "Semiconductors & Power": 41.67,
+      "Op-Amps & Filters": 25.0,
+      "Digital Logic & Timing": 66.67,
+      "Embedded Systems & Buses": 83.33
+    },
+    "difficulty_accuracy": {
+      "Easy": 30.0,
+      "Medium": 60.0,
+      "Hard": 70.0
+    },
+    "option_distribution": {
+      "A": 25,
+      "B": 8,
+      "C": 3,
+      "D": 24,
+      "INVALID": 0
+    },
+    "total_eval_time_s": 40.06
+  },
+  "qwen2.5_1.5b_instruct": {
+    "display_name": "Qwen2.5-1.5B-Instruct",
+    "org": "Alibaba (Qwen2.5)",
+    "params": "1.5B",
+    "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "total_items": 60,
+    "correct_count": 40,
+    "accuracy": 66.67,
+    "format_compliance": 100.0,
+    "avg_latency_s": 0.646,
+    "category_accuracy": {
+      "DC & Resistor Networks": 50.0,
+      "Semiconductors & Power": 58.33,
+      "Op-Amps & Filters": 50.0,
+      "Digital Logic & Timing": 91.67,
+      "Embedded Systems & Buses": 83.33
+    },
+    "difficulty_accuracy": {
+      "Easy": 55.0,
+      "Medium": 60.0,
+      "Hard": 85.0
+    },
+    "option_distribution": {
+      "A": 21,
+      "B": 10,
+      "C": 22,
+      "D": 7,
+      "INVALID": 0
+    },
+    "total_eval_time_s": 38.82
+  },
+  "qwen3_0.6b": {
+    "display_name": "Qwen3-0.6B",
+    "org": "Alibaba (Qwen3)",
+    "params": "0.6B",
+    "hf_id": "Qwen/Qwen3-0.6B",
+    "total_items": 60,
+    "correct_count": 41,
+    "accuracy": 68.33,
+    "format_compliance": 100.0,
+    "avg_latency_s": 0.71,
+    "category_accuracy": {
+      "DC & Resistor Networks": 41.67,
+      "Semiconductors & Power": 66.67,
+      "Op-Amps & Filters": 66.67,
+      "Digital Logic & Timing": 75.0,
+      "Embedded Systems & Buses": 91.67
+    },
+    "difficulty_accuracy": {
+      "Easy": 60.0,
+      "Medium": 70.0,
+      "Hard": 75.0
+    },
+    "option_distribution": {
+      "A": 12,
+      "B": 18,
+      "C": 19,
+      "D": 11,
+      "INVALID": 0
+    },
+    "total_eval_time_s": 42.66
+  },
+  "granite_4.0_350m": {
+    "display_name": "Granite-4.0-350M",
+    "org": "IBM (Granite)",
+    "params": "350M",
+    "hf_id": "ibm-granite/granite-4.0-350m",
+    "total_items": 60,
+    "correct_count": 26,
+    "accuracy": 43.33,
+    "format_compliance": 100.0,
+    "avg_latency_s": 0.441,
+    "category_accuracy": {
+      "DC & Resistor Networks": 33.33,
+      "Semiconductors & Power": 41.67,
+      "Op-Amps & Filters": 41.67,
+      "Digital Logic & Timing": 41.67,
+      "Embedded Systems & Buses": 58.33
+    },
+    "difficulty_accuracy": {
+      "Easy": 15.0,
+      "Medium": 65.0,
+      "Hard": 50.0
+    },
+    "option_distribution": {
+      "A": 14,
+      "B": 1,
+      "C": 1,
+      "D": 44,
+      "INVALID": 0
+    },
+    "total_eval_time_s": 26.55
+  },
+  "smollm2_360m_instruct": {
+    "display_name": "SmolLM2-360M-Instruct",
+    "org": "Hugging Face",
+    "params": "360M",
+    "hf_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "total_items": 60,
+    "correct_count": 18,
+    "accuracy": 30.0,
+    "format_compliance": 100.0,
+    "avg_latency_s": 0.873,
+    "category_accuracy": {
+      "DC & Resistor Networks": 33.33,
+      "Semiconductors & Power": 25.0,
+      "Op-Amps & Filters": 25.0,
+      "Digital Logic & Timing": 41.67,
+      "Embedded Systems & Buses": 25.0
+    },
+    "difficulty_accuracy": {
+      "Easy": 5.0,
+      "Medium": 40.0,
+      "Hard": 45.0
+    },
+    "option_distribution": {
+      "A": 54,
+      "B": 0,
+      "C": 0,
+      "D": 6,
+      "INVALID": 0
+    },
+    "total_eval_time_s": 52.46
+  }
+}
